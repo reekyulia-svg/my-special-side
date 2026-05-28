@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Особиста сторінка Рєєк Юлії з інформацією про навчання, улюблені фільми, настрій і рідне місто Краматорськ.">
+  <title>Моя особиста сторінка | Рєєк Юлія</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-theme="light">
+  <a class="skip-link" href="#main">Перейти до основного змісту</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Головна навігація">
+      <a class="brand" href="index.html" aria-label="На головну сторінку">Рєєк Юлія</a>
+      <div class="nav-links">
+        <a href="#study">Навчання</a>
+        <a href="#films">Фільми</a>
+        <a href="#moods">Настрої</a>
+        <a href="#kramatorsk">Краматорськ</a>
+        <a href="project.html">3D-проєкт</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Перемикач стилю сторінки">
+        <button class="theme-button is-active" type="button" data-theme-choice="light">Світла</button>
+        <button class="theme-button" type="button" data-theme-choice="dark">Темна</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Моя особиста сторінка</p>
+        <h1>Спокійна зовні, але з цілим світом всередині.</h1>
+        <p class="hero-text">
+          Я Рєєк Юлія. Це сторінка про навчання, улюблені історії, настрій у трьох фотографіях
+          і місто, яке завжди залишається важливою частиною мене.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="mailto:Yuliia.Rieiek@infiz.khpi.edu.ua">Написати мені</a>
+          <a class="button secondary" href="#kramatorsk">Подивитися місто</a>
+        </div>
+      </div>
+      <aside class="identity-panel reveal" aria-label="Коротка інформація">
+        <div class="paper-note">
+          <span class="note-label">Ім'я</span>
+          <strong>Рєєк Юлія</strong>
+        </div>
+        <div class="paper-note offset">
+          <span class="note-label">Електронна пошта</span>
+          <a href="mailto:Yuliia.Rieiek@infiz.khpi.edu.ua">Yuliia.Rieiek@infiz.khpi.edu.ua</a>
+        </div>
+        <div class="trait-cluster" role="list" aria-label="Три риси характеру">
+          <span role="listitem">спокійна зовні</span>
+          <span role="listitem">вибухова всередині</span>
+          <span role="listitem">вперта й чутлива</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="quote-band reveal" aria-labelledby="quote-title">
+      <div class="quote-inner">
+        <h2 class="eyebrow" id="quote-title">Улюблена цитата</h2>
+        <blockquote>
+          «Я не ідеальна людина, але завжди залишаюся собою — і саме в цьому моя сила.»
+        </blockquote>
+        <cite>Автор невідомий</cite>
+      </div>
+    </section>
+
+    <section class="content-section study-section" id="study" aria-labelledby="study-title">
+      <div class="section-heading centered-heading reveal">
+        <h2 id="study-title">Предмети, викладачі та оцінки</h2>
+      </div>
+
+      <div class="table-wrap reveal" role="region" tabindex="0" aria-label="Таблиця з оцінками">
+        <table>
+          <caption>Предмети, викладачі та оцінки</caption>
+          <thead>
+            <tr>
+              <th scope="col">№</th>
+              <th scope="col">Дисципліна</th>
+              <th scope="col">Викладач</th>
+              <th scope="col">ЄІЗ</th>
+              <th scope="col">Нац.</th>
+              <th scope="col">Бал</th>
+              <th scope="col">ECTS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Математична логіка, теорія алгоритмів та структури даних</td>
+              <td>Татарінова О.А. [КМПС]</td>
+              <td>Е<br>Р</td>
+              <td>3</td>
+              <td>70</td>
+              <td>D</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Математичні методи моделювання та обробки даних</td>
+              <td>Іглін С.П. [ММІОІ]</td>
+              <td>Е<br>Р</td>
+              <td>4</td>
+              <td>85</td>
+              <td>B</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Організація баз даних</td>
+              <td>Мартиненко Г.Ю. [ММІОІ]</td>
+              <td>Е<br>КР</td>
+              <td>5</td>
+              <td>97</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Програмування GUI</td>
+              <td>Дашкевич А.О. [ГМКГ]</td>
+              <td>Е<br>Р</td>
+              <td>3</td>
+              <td>73</td>
+              <td>D</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Технології програмування</td>
+              <td>Шаповалова М.І. [ММІОІ]</td>
+              <td>Е<br>КР</td>
+              <td>3</td>
+              <td>60</td>
+              <td>E</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Іноземна мова</td>
+              <td>Рубцова В.В. [МКІМ]</td>
+              <td>З<br>-</td>
+              <td>4</td>
+              <td>77</td>
+              <td>C</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>ОК СВУ</td>
+              <td>Ширяєва С.В. [ФВ]</td>
+              <td>З<br>-</td>
+              <td>3</td>
+              <td>64</td>
+              <td>D</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>Правознавство</td>
+              <td>Кузьменко О.В. [П]</td>
+              <td>З<br>РЕ</td>
+              <td>5</td>
+              <td>95</td>
+              <td>A</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-section split-section" id="films" aria-labelledby="films-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Сюжети, які чіпляють</p>
+        <h2 id="films-title">П'ять улюблених фільмів</h2>
+        <p>
+          У цих історіях мені подобаються сильні героїні, боротьба з системою,
+          внутрішня впертість і красивий візуальний стиль.
+        </p>
+      </div>
+      <ol class="film-list reveal">
+        <li><a href="https://uk.wikipedia.org/wiki/Голодні_ігри_(фільм)" target="_blank" rel="noopener noreferrer">«Голодні ігри»</a></li>
+        <li><a href="https://uk.wikipedia.org/wiki/Дивергент_(фільм)" target="_blank" rel="noopener noreferrer">«Дивергент»</a></li>
+        <li><a href="https://uk.wikipedia.org/wiki/Круелла_(фільм)" target="_blank" rel="noopener noreferrer">«Круелла»</a></li>
+        <li><a href="https://uk.wikipedia.org/wiki/Малефісента_(фільм)" target="_blank" rel="noopener noreferrer">«Малефісента»</a></li>
+        <li><a href="https://uk.wikipedia.org/wiki/Той,_що_біжить_лабіринтом_(фільм)" target="_blank" rel="noopener noreferrer">«Той, що біжить лабіринтом»</a></li>
+      </ol>
+    </section>
+
+    <section class="content-section" id="moods" aria-labelledby="moods-title">
+      <div class="section-heading centered-heading reveal">
+        <p class="eyebrow">Три стани</p>
+        <h2 id="moods-title">Настрій у фотографіях</h2>
+        <p>Три стани та інші моменти найточніше можна описати не словами, а візуально — у фото.</p>
+      </div>
+      <div class="mood-grid">
+        <figure class="mood-card reveal">
+          <img src="images/happy.png" alt="Світле фото, що показує щасливий настрій" loading="lazy">
+          <figcaption>Веселий режим увімкнено</figcaption>
+        </figure>
+        <figure class="mood-card reveal">
+          <img src="images/sad.png" alt="Фото, що показує сумний і трохи сердитий настрій" loading="lazy">
+          <figcaption>Веселий режим вимкнено</figcaption>
+        </figure>
+        <figure class="mood-card reveal">
+          <img src="images/now.png" alt="Спокійне фото, що показує теперішній сонний настрій" loading="lazy">
+          <figcaption>Зараз (відпочиваю від справ)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="content-section city-section" id="kramatorsk" aria-labelledby="city-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Рідне місто</p>
+        <h2 id="city-title">Краматорськ</h2>
+      </div>
+      <div class="city-layout">
+        <div class="city-copy reveal">
+          <p>
+            У північній частині Донецької області розташувалося самобутнє й сильне місто
+            Краматорськ. Поєднавши багату історію, промисловий потенціал, культурне життя
+            та незламний дух людей, воно стало одним із найважливіших міст сходу України.
+            Краматорськ — це не просто населений пункт, а місто характеру, праці та сили,
+            яке живе у своєму ритмі та зберігає особливу атмосферу.
+          </p>
+          <p>
+            Місто розташоване на берегах річки Казенний Торець і є важливим промисловим
+            та транспортним центром регіону. Через Краматорськ проходять важливі
+            автомобільні та залізничні шляхи, що з'єднують схід і центр України. Воно
+            складається з різних районів, кожен із яких має свою історію та настрій.
+          </p>
+          <p>
+            Краматорськ відомий своїми підприємствами, парками, сучасними вулицями та
+            людьми, які попри всі труднощі продовжують любити своє місто. Для багатьох це
+            не просто точка на карті, а місце, де живуть спогади, дитинство, рідні люди й
+            частинка душі.
+          </p>
+        </div>
+
+        <div class="slideshow reveal" data-slideshow role="region" aria-label="Слайд-шоу з фотографіями Краматорська">
+          <div class="slide-frame">
+            <img class="slide-image" src="images/kramatorsk-night-fountains.jpg" alt="Нічні фонтани у Краматорську">
+          </div>
+          <div class="slide-meta">
+            <p class="slide-title">Нічні фонтани</p>
+            <p class="slide-credit">Фото з Wikimedia Commons</p>
+          </div>
+          <div class="slide-controls">
+            <button class="icon-button" type="button" data-slide-prev aria-label="Попередній слайд">Назад</button>
+            <div class="slide-dots" data-slide-dots role="group" aria-label="Індикатори слайдів"></div>
+            <button class="icon-button" type="button" data-slide-next aria-label="Наступний слайд">Далі</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-panel reveal">
+        <iframe
+          title="Карта Краматорська"
+          src="https://www.google.com/maps?q=Kramatorsk,%20Ukraine&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <details class="credits reveal">
+        <summary>Джерела фотографій слайд-шоу</summary>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Night_fountains_(51266199258).jpg" target="_blank" rel="noopener noreferrer">Night fountains</a>, Wikimedia Commons.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D1%80%D1%81%D1%8C%D0%BA.jpg" target="_blank" rel="noopener noreferrer">Краматорськ</a>, Wikimedia Commons.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83%D1%85%D0%B8%D0%B9_%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%BD.jpg" target="_blank" rel="noopener noreferrer">Сухий фонтан</a>, Wikimedia Commons.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%B2%D0%B0_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D1%83.jpg" target="_blank" rel="noopener noreferrer">Церква в парку</a>, Wikimedia Commons.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Особиста сторінка Рєєк Юлії</p>
+    <a href="#top" data-scroll-top>Повернутися нагору</a>
+  </footer>
+</body>
+</html>

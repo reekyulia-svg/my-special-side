@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сторінка про цифрове мистецтво з інтерактивною 3D-моделлю Sketchfab.">
+  <title>Цифрове мистецтво | 3D-проєкт</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-theme="light">
+  <a class="skip-link" href="#main">Перейти до основного змісту</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Головна навігація">
+      <a class="brand" href="index.html" aria-label="На особисту сторінку">Рєєк Юлія</a>
+      <div class="nav-links">
+        <a href="index.html#study">Навчання</a>
+        <a href="index.html#films">Фільми</a>
+        <a href="index.html#moods">Настрої</a>
+        <a href="index.html#kramatorsk">Краматорськ</a>
+        <a aria-current="page" href="project.html">3D-проєкт</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Перемикач стилю сторінки">
+        <button class="theme-button is-active" type="button" data-theme-choice="light">Світла</button>
+        <button class="theme-button" type="button" data-theme-choice="dark">Темна</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="project-hero section-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Улюблений проєкт</p>
+        <h1>Цифрове мистецтво, яке можна роздивлятися з усіх боків.</h1>
+        <p class="hero-text">
+          3D-модель на сторінці перетворює звичайний перегляд на маленьку взаємодію:
+          її можна обертати, наближати й досліджувати деталі, ніби об'єкт стоїть поруч.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#model">Відкрити модель</a>
+          <a class="button secondary" href="index.html">Назад на особисту сторінку</a>
+        </div>
+      </div>
+      <aside class="project-note reveal">
+        <p class="eyebrow">Чому це цікаво</p>
+        <p>
+          Мені подобається, що 3D-модель не стоїть на місці, як звичайна картинка.
+          Її можна покрутити, придивитися до форми й самому вирішити, з якого боку вона
+          виглядає найцікавіше. Через це сторінка відчувається живішою.
+        </p>
+      </aside>
+    </section>
+
+    <section class="content-section model-section" id="model" aria-labelledby="model-title">
+      <div class="section-heading centered-heading reveal">
+        <h2 id="model-title">Інтерактивна 3D-модель</h2>
+      </div>
+
+      <div class="model-frame reveal">
+        <iframe
+          title="Інтерактивна 3D-модель на Sketchfab"
+          src="https://sketchfab.com/models/3da649dd14df43f4966b3a38577262fc/embed"
+          allow="autoplay; fullscreen; xr-spatial-tracking"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+
+      <div class="model-actions reveal">
+        <a class="button primary" href="https://sketchfab.com/models/3da649dd14df43f4966b3a38577262fc/embed" target="_blank" rel="noopener noreferrer">Відкрити модель у новій вкладці</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Особиста сторінка Рєєк Юлії</p>
+    <a href="#top" data-scroll-top>Повернутися нагору</a>
+  </footer>
+</body>
+</html>
